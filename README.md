@@ -169,3 +169,7 @@ $env:ELECTRON_RUN_AS_NODE = "1"
 - 在可视化控制台保存时，API Key 只写入 DSH 凭据存储，配置文件中不会保留明文 `apiKey`；如果手工在 `relay.config.json` 写了明文 `apiKey`，插件读取后会迁移到凭据存储，下次在界面保存时从配置文件移除。
 - 不要把 `relay.config.json`、`relay.status.json` 发给别人或提交到仓库；真实地址和密钥只留在本机。
 - 插件只读取配置并注册模型路由，不会修改 DSH 默认模型，也不会修改你的其他配置。
+
+## 七、许可证
+
+本项目采用 [MIT License](./LICENSE) 开源。
