@@ -1,0 +1,21 @@
+{
+  "provider": "relay-station",
+  "displayName": "第三方中转站",
+  "api": "openai-completions",
+  "baseURL": "https://你的中转站域名/v1",
+  "apiKeyEnv": "RELAY_STATION_API_KEY",
+  "apiKey": "",
+  "defaultModel": "",
+  "models": [
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o mini",
+      "contextWindow": 128000,
+      "maxTokens": 16384,
+      "input": ["text"]
+    }
+  ],
+  "compat": {
+    "maxTokensField": "max_tokens"
+  }
+}

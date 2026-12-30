@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Relay Station",
+    "description": "Connect a third-party relay station (OpenAI-compatible API) to DeepSeek Harness. Models declared in relay.config.json appear as a model route; the config file is hot-reloaded."
+  }
+}

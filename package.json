@@ -1,0 +1,49 @@
+{
+  "name": "@local/dsh-relay-station",
+  "version": "1.1.0",
+  "private": true,
+  "description": "第三方中转站（OpenAI 兼容接口）接入：把配置里的模型注册为 DeepSeek Harness 的模型路由，并提供侧边栏可视化控制台（检测模型、保存配置、测试连通性）。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hu-carrots/dsh-relay-station.git"
+  },
+  "homepage": "https://github.com/hu-carrots/dsh-relay-station#readme",
+  "bugs": {
+    "url": "https://github.com/hu-carrots/dsh-relay-station/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "relay.config.json",
+    "relay.config.example.json",
+    "relay_client.py",
+    "README.md"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.1.7-rc.1 <0.5.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

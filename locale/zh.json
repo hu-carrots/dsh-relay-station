@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "第三方中转站",
+    "description": "把第三方中转站（OpenAI 兼容接口）接入 DeepSeek Harness：relay.config.json 里声明的模型会注册为模型路由，配置文件修改后自动热更新。"
+  }
+}

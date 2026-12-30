@@ -1,0 +1,5 @@
+# 本地配置含 API Key，不要提交到版本库
+relay.config.json
+relay.status.json
+__pycache__/
+*.pyc
